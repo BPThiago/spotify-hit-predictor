@@ -1,0 +1,13 @@
+[project]
+name = "spotify-hit-predictor"
+version = "0.1.0"
+dependencies = [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "scikit-learn",
+    "kagglehub",
+    "optuna",
+    "ipykernel",
+]
